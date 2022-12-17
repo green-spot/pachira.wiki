@@ -5,6 +5,7 @@ $ composer require green-spot/pachira
 $ cp -r vendor/green-spot/pachira/samples/. ./
 ```
 
+# ドキュメント
 - [ルーティング](/green-spot/pachira/wiki/ルーティング)
 - [ビュー](/green-spot/pachira/wiki/ビュー)
 - [ミドルウェア](/green-spot/pachira/wiki/ミドルウェア)
