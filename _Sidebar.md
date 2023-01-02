@@ -5,3 +5,4 @@
 - [グループ](/green-spot/pachira/wiki/グループ)
 - [プラグイン](/green-spot/pachira/wiki/プラグイン)
 - [組み込み関数](/green-spot/pachira/wiki/組み込み関数)
+- [autoload](/green-spot/pachira/wiki/autoload)
